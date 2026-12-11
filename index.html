@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marco 4 · Adivina la palabra con 4 fotos</title>
+<meta name="description" content="Marco 4 es un juego de palabras para Android: mira cuatro fotos, descubre qué tienen en común y completa la palabra. 1000 niveles, pistas, logros y recompensa diaria.">
+<!--
+  ANTES DE PUBLICAR:
+  1. Reemplaza el texto resaltado [TU NOMBRE] y [TU CORREO] (están al final de la página).
+  2. Cuando Uptodown publique tu app, borra el bloque "Próximamente" y quita los
+     comentarios del botón de Uptodown, poniendo ahí el enlace real de tu app.
+-->
+<style>
+  :root { --fondo: #ffffff; --texto: #1f2430; --suave: #5b6272; --linea: #dfe3ea; --acento: #2457c5; --sobre-acento: #ffffff; --tarjeta: #f5f7fb; --marca: #fff3b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fondo: #14171f; --texto: #e7eaf1; --suave: #a3aabb; --linea: #2b3040; --acento: #8db0ff; --sobre-acento: #10131a; --tarjeta: #1c2030; --marca: #5a4b00; }
+  }
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 56px; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 8px; }
+  h1 span { color: var(--acento); }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+  p { margin: 8px 0; }
+  .lema { font-size: 1.15rem; color: var(--suave); margin-bottom: 24px; }
+  .descargas { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 600; text-decoration: none; background: var(--acento); color: var(--sobre-acento); }
+  .pronto { display: inline-block; padding: 12px 22px; border-radius: 10px; border: 1px dashed var(--linea); color: var(--suave); }
+  .nota { font-size: .9rem; color: var(--suave); }
+  .pasos { counter-reset: paso; list-style: none; padding: 0; display: grid; gap: 12px; }
+  .pasos li { counter-increment: paso; background: var(--tarjeta); border-radius: 12px; padding: 14px 16px 14px 56px; position: relative; }
+  .pasos li::before { content: counter(paso); position: absolute; left: 16px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: var(--acento); color: var(--sobre-acento); font-weight: 700; display: grid; place-items: center; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .rejilla div { background: var(--tarjeta); border-radius: 12px; padding: 14px 16px; }
+  .rejilla strong { display: block; margin-bottom: 2px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--linea); color: var(--suave); font-size: .95rem; }
+  footer a { color: var(--acento); }
+  mark { background: var(--marca); color: inherit; padding: 0 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Marco <span>4</span></h1>
+  <p class="lema">Mira cuatro fotos, descubre qué tienen en común y escribe la palabra.</p>
+  <p>Un juego de palabras para Android con 1000 niveles de dificultad creciente. Funciona sin cuenta y puedes jugar sin conexión.</p>
+
+  <div class="descargas">
+    <span class="pronto">Próximamente en Uptodown</span>
+    <!--
+    <a class="btn" href="PON_AQUI_EL_ENLACE_DE_UPTODOWN">Descargar en Uptodown</a>
+    -->
+  </div>
+  <p class="nota">Compatible con Android 7.0 o superior.</p>
+
+  <h2>Cómo se juega</h2>
+  <ol class="pasos">
+    <li>Observa las cuatro fotos del nivel: todas se relacionan con la misma palabra.</li>
+    <li>Toca las letras de abajo para escribir la respuesta en las casillas.</li>
+    <li>Si te atascas, usa una pista: revela una letra o quita las que sobran.</li>
+  </ol>
+
+  <h2>Qué incluye</h2>
+  <div class="rejilla">
+    <div><strong>1000 niveles</strong>Desde fáciles hasta «Súper experto».</div>
+    <div><strong>Pistas y monedas</strong>Gana monedas al superar niveles y úsalas en pistas.</div>
+    <div><strong>Recompensa diaria</strong>Entra cada día y mantén tu racha.</div>
+    <div><strong>Logros y estadísticas</strong>Sigue tu progreso y desbloquea premios.</div>
+  </div>
+
+  <footer>
+    <p>Desarrollado por <mark>Ander</mark> · Contacto: <mark>andersitoflw5629@gmail.com</mark></p>
+    <p><a href="privacidad.html">Política de privacidad</a></p>
+  </footer>
+</main>
+</body>
+</html>
